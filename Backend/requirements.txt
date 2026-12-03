@@ -1,0 +1,11 @@
+django>=5.0
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+django-filter
+psycopg2-binary
+reportlab
+openpyxl
+celery
+redis
+gunicorn
