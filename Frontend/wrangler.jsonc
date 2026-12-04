@@ -1,0 +1,12 @@
+
+{
+  "name": "grow-branz-internal",
+  "compatibility_date": "2026-12-01",
+  "observability": {
+    "enabled": true
+  },
+  "assets": {
+    "directory": "./dist/Frontend/browser",
+    "not_found_handling": "single-page-application"
+  }
+}
